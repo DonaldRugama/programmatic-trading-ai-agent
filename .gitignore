@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Environment variables / credentials
+.env
+*.json
+!sample_data/*.json
+
+# Local data and reports
+*.xlsx
+*.xls
+*.csv
+!sample_data/*.csv
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
